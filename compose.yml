@@ -1,0 +1,7 @@
+services:
+  kafka:
+    image: confluentinc/confluent-local:latest
+    environment:
+      TOPIC_AUTO_CREATE: "true"
+    ports:
+      - "9092:9092"
